@@ -1,13 +1,39 @@
 import Link from "next/link";
 import { Camera, AtSign, CirclePlay } from "lucide-react";
 const columns = [
-  { title: "Shop", links: ["All blades", "Swords", "Knives", "Axes"] },
+  {
+    title: "Shop",
+    links: [
+      ["All blades", "/#catalog"],
+      ["Swords", "/#catalog"],
+      ["Knives", "/#catalog"],
+      ["Axes", "/#catalog"],
+    ],
+  },
   {
     title: "Custom Forge",
-    links: ["Request a custom order", "Personal engraving", "How it works"],
+    links: [
+      ["Request a custom order", "mailto:hello@risingblades.store?subject=Custom%20Order"],
+      ["Personal engraving", "mailto:hello@risingblades.store?subject=Personalization"],
+      ["How it works", "/#policies"],
+    ],
   },
-  { title: "About", links: ["Our craft", "Materials", "Our story"] },
-  { title: "Help", links: ["Shipping & delivery", "Returns", "Contact us"] },
+  {
+    title: "About",
+    links: [
+      ["Our craft", "/#story"],
+      ["Materials", "/#story"],
+      ["Our story", "/#story"],
+    ],
+  },
+  {
+    title: "Help",
+    links: [
+      ["Shipping & delivery", "/#policies"],
+      ["Returns", "/#policies"],
+      ["Contact us", "mailto:hello@risingblades.store"],
+    ],
+  },
 ];
 export default function Footer() {
   return (
@@ -23,10 +49,10 @@ export default function Footer() {
                 {c.title}
               </h3>
               <ul className="space-y-3 text-sm text-[#66625c]">
-                {c.links.map((link) => (
-                  <li key={link}>
-                    <Link href="/#catalog" className="hover:text-black">
-                      {link}
+                {c.links.map(([label, href]) => (
+                  <li key={label}>
+                    <Link href={href} className="hover:text-black">
+                      {label}
                     </Link>
                   </li>
                 ))}
