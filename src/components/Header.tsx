@@ -78,7 +78,7 @@ export default function Header() {
               </b>
             )}
           </button>
-          <Link href="/admin/login" className="rounded-full bg-[#6E0202] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#520101] max-sm:px-3 max-sm:py-2">
+          <Link href="/admin/login" className="rounded-full border border-[#b68a43]/70 bg-[#24201c] px-4 py-2 text-xs font-semibold text-white transition hover:border-[#d1aa69] hover:bg-[#6e0202] max-sm:px-3 max-sm:py-2">
             Admin
           </Link>
         </div>

@@ -216,12 +216,12 @@ export default function Home() {
       <section id="story" className="scroll-mt-6 bg-[#f4f2ee] py-16 sm:py-20">
         <div className="page-wrap">
           <div className="grid overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_80px_-48px_rgba(34,24,20,.35)] lg:grid-cols-[1.05fr_.95fr]">
-            <div className="relative flex min-h-[340px] flex-col justify-between overflow-hidden bg-[#6e0202] p-8 text-white sm:p-12 lg:p-14">
-              <div className="absolute -right-16 -top-24 h-72 w-72 rounded-full border border-white/10" />
-              <div className="absolute -right-4 -top-12 h-52 w-52 rounded-full border border-white/10" />
+            <div className="relative flex min-h-[340px] flex-col justify-between overflow-hidden bg-[#24201c] p-8 text-white sm:p-12 lg:p-14">
+              <div className="absolute -right-16 -top-24 h-72 w-72 rounded-full border border-[#b68a43]/25" />
+              <div className="absolute -right-4 -top-12 h-52 w-52 rounded-full border border-[#b68a43]/25" />
               <div className="relative">
                 <span className="inline-flex items-center gap-2 rounded-full border border-white/25 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[.2em] text-white/80">
-                  <Anvil size={13} /> The Rising Blades story
+                  <Anvil size={13} className="text-[#d2ae70]" /> The Rising Blades story
                 </span>
                 <h2 className="serif mt-8 max-w-xl text-4xl leading-[1.08] sm:text-5xl">
                   Made for the stories we keep.
@@ -267,7 +267,7 @@ export default function Home() {
               { icon: Handshake, title: "Here to help", text: "Questions about a piece? Reach out and talk with our team." },
             ].map(({ icon: Icon, title, text }) => (
               <div key={title} className="rounded-2xl border border-[#e7e1da] bg-white/75 p-5 sm:p-6">
-                <Icon size={19} strokeWidth={1.7} className="text-[#6e0202]" />
+                <Icon size={19} strokeWidth={1.7} className="text-[#a77a35]" />
                 <h4 className="mt-4 text-sm font-semibold text-[#292522]">{title}</h4>
                 <p className="mt-2 text-xs leading-6 text-[#77706a]">{text}</p>
               </div>
@@ -300,10 +300,10 @@ export default function Home() {
             ].map(({ icon: Icon, number, title, text }) => (
               <article key={number} className="group rounded-2xl border border-[#e9e5df] bg-[#fcfbf9] p-6 transition hover:-translate-y-1 hover:border-[#d4c5b9] hover:shadow-lg hover:shadow-[#382014]/5">
                 <div className="flex items-center justify-between">
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-[#6e0202] text-white">
+                  <span className="grid h-11 w-11 place-items-center rounded-full bg-[#24201c] text-[#d2ae70]">
                     <Icon size={19} strokeWidth={1.7} />
                   </span>
-                  <span className="serif text-sm text-[#b3a69b]">{number}</span>
+                  <span className="serif text-sm text-[#a77a35]">{number}</span>
                 </div>
                 <h3 className="serif mt-7 text-xl text-[#292522]">{title}</h3>
                 <p className="mt-3 text-xs leading-6 text-[#756e68]">{text}</p>
@@ -318,7 +318,7 @@ export default function Home() {
             </div>
             <a
               href="mailto:hello@risingblades.store"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#6e0202] px-5 py-3 text-xs font-semibold text-white transition hover:bg-[#520101]"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#24201c] px-5 py-3 text-xs font-semibold text-white transition hover:bg-[#6e0202]"
             >
               Contact the shop <ArrowUpRight size={15} />
             </a>

@@ -29,13 +29,13 @@ export default function CrimsonShopBar() {
           <div className="flex gap-2">
             <Link
               href="mailto:hello@risingblades.store"
-              className="rounded-full border border-white/70 px-5 py-2 text-xs font-medium hover:bg-white hover:text-[#6e0202] max-sm:px-3"
+              className="rounded-full border border-[#d2ae70]/80 px-5 py-2 text-xs font-medium transition hover:bg-[#d2ae70] hover:text-[#24201c] max-sm:px-3"
             >
               Contact
             </Link>
             <Link
               href="#catalog"
-              className="rounded-full border border-white/70 px-5 py-2 text-xs font-medium hover:bg-white hover:text-[#6e0202] max-sm:px-3"
+              className="rounded-full border border-[#d2ae70]/80 px-5 py-2 text-xs font-medium transition hover:bg-[#d2ae70] hover:text-[#24201c] max-sm:px-3"
             >
               Follow
             </Link>
@@ -44,7 +44,7 @@ export default function CrimsonShopBar() {
 
         <div className="flex min-h-12 flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-white/20 py-2 sm:py-0">
           <nav className="flex gap-5 whitespace-nowrap text-xs sm:gap-7">
-            <a className="border-b-2 border-white py-3 font-semibold" href="#catalog">
+            <a className="border-b-2 border-[#d2ae70] py-3 font-semibold" href="#catalog">
               Items
             </a>
             <a className="py-3 text-white/75" href="#story">
