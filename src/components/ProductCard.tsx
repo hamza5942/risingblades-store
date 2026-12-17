@@ -4,8 +4,8 @@ import type { Product } from "@/types/store";
 export default function ProductCard({ product }: { product: Product }) {
   const discount = product.originalPrice > 0 ? Math.round((1 - product.price / product.originalPrice) * 100) : 0;
   return (
-    <Link href={`/product/${product.slug}`} className="group block min-w-0">
-      <div className="relative aspect-square overflow-hidden rounded-lg bg-[#f4f2ee]">
+    <Link href={`/product/${product.slug}`} className="group block min-w-0" data-reveal>
+      <div className="product-card-frame relative aspect-square overflow-hidden rounded-lg bg-[#f4f2ee]">
         <Image
           src={product.images[0]}
           alt={product.title}

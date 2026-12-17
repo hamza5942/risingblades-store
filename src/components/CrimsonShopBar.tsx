@@ -9,7 +9,7 @@ export default function CrimsonShopBar() {
   const { products } = useStore();
 
   return (
-    <section className="shopbar">
+    <section className="shopbar" data-reveal>
       <div className="page-wrap">
         <div className="flex flex-wrap items-center gap-4 py-5">
           <Image

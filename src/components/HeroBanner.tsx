@@ -16,6 +16,7 @@ export default function HeroBanner() {
     <Link
       href={bannerConfig.targetUrl || "/"}
       className="relative block h-[240px] overflow-hidden bg-[#201914] sm:h-[340px] md:h-[440px]"
+      data-reveal
     >
       <div
         className="absolute inset-0 bg-cover bg-center"

@@ -13,7 +13,7 @@ export default function Header() {
   const { cartItems, wishlist, setCartOpen, categories } = useStore();
   const count = cartItems.reduce((sum, item) => sum + item.quantity, 0);
   return (
-    <header className="bg-white border-b border-[#eee]">
+    <header className="bg-white border-b border-[#eee]" data-reveal>
       <div className="page-wrap flex h-[72px] items-center gap-4 max-sm:h-auto max-sm:min-h-[62px] max-sm:flex-wrap max-sm:gap-x-2 max-sm:gap-y-0 max-sm:py-2">
         <Link
           href="/"

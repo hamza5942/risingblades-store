@@ -19,7 +19,7 @@ export default function ProductDetail({ product }: { product: Product }) {
   const [shipping, setShipping] = useState(false);
   const { addToCart } = useStore();
   return (
-    <div className="page-wrap pb-8 pt-5">
+    <div className="page-wrap pb-8 pt-5" data-reveal>
       <p className="mb-5 text-xs text-gray-500">
         <Link href="/">Homepage</Link>
         <span className="px-2">›</span>

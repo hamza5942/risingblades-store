@@ -47,7 +47,7 @@ export default function Home() {
     <>
       <HeroBanner />
       <CrimsonShopBar />
-      <section id="catalog" className="page-wrap py-10">
+      <section id="catalog" className="page-wrap py-10" data-reveal>
         <div className="mb-7 flex flex-col items-center gap-2 px-6 text-center">
           <div className="mx-auto max-w-3xl">
             <p className="text-[10px] uppercase tracking-[.2em] text-[#777]">
@@ -213,7 +213,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section id="story" className="scroll-mt-6 bg-[#f4f2ee] py-16 sm:py-20">
+      <section id="story" className="scroll-mt-6 bg-[#f4f2ee] py-16 sm:py-20" data-reveal>
         <div className="page-wrap">
           <div className="grid overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_80px_-48px_rgba(34,24,20,.35)] lg:grid-cols-[1.05fr_.95fr]">
             <div className="relative flex min-h-[340px] flex-col justify-between overflow-hidden bg-[#24201c] p-8 text-white sm:p-12 lg:p-14">
@@ -276,7 +276,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="policies" className="scroll-mt-6 bg-white py-16 sm:py-20">
+      <section id="policies" className="scroll-mt-6 bg-white py-16 sm:py-20" data-reveal>
         <div className="page-wrap">
           <div className="mx-auto max-w-2xl text-center">
             <span className="inline-flex items-center gap-2 rounded-full bg-[#f4f2ee] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[.2em] text-[#75675e]">

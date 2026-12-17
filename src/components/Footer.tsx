@@ -37,7 +37,7 @@ const columns = [
 ];
 export default function Footer() {
   return (
-    <footer className="mt-16 bg-[#F4F2EE] text-[#292724]">
+    <footer className="mt-16 bg-[#F4F2EE] text-[#292724]" data-reveal>
       <div className="page-wrap py-12">
         <p className="serif mb-10 text-center text-3xl max-sm:text-2xl">
           Forging heirlooms with a story. Crafted to last.
