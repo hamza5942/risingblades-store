@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rising Blades
 
-## Getting Started
+## Local setup
 
-First, run the development server:
+1. Copy `.env.example` to `.env.local` and set `MONGODB_URI` to your MongoDB Atlas connection string (or a local MongoDB URL).
+2. Set `JWT_SECRET` to a random value with at least 32 characters.
+3. Install dependencies and start Next.js:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Create the initial administrator once, while the server is running:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+curl -X POST http://localhost:3000/api/admin/seed
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The endpoint creates `admin@risingblades.com` with the initial password `12345678` only when the database has no admin accounts. It returns a conflict after an admin exists. You can also run `npm run setup:admin` against the configured database. Sign in at [http://localhost:3000/admin/login](http://localhost:3000/admin/login), then change the initial password in Admin Settings.
 
-## Learn More
+The public catalog reads categories, weapons, and banner configuration from the same MongoDB database. It stays empty until you add records in the admin panel.
 
-To learn more about Next.js, take a look at the following resources:
+## Data and uploads
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+MongoDB stores admin credentials, banner settings, categories, weapons, and uploaded image bytes. Admin image uploads are resized to a maximum of 1600 pixels and converted to WebP before being stored in the `Media` collection. Images are served from `/api/media/[id]`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Production
 
-## Deploy on Vercel
+Configure `MONGODB_URI` and a strong `JWT_SECRET` in the deployment environment, then run:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+npm run start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Admin sessions use the signed, HTTP-only `rb_admin_session` cookie. Admin API writes require a valid session and same-origin request. Customer sign-in remains separate from admin access.

@@ -5,13 +5,20 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "setup:admin": "node scripts/setup-admin.mjs",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.94.0",
+    "mongoose": "^9.13.6",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "sharp": "^0.35.6",
+    "yet-another-react-lightbox": "^3.33.2"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
